@@ -38,5 +38,3 @@ An Android application built with Java and XML for managing contacts locally usi
 ## APK Location
 - The compiled APK is located directly in the root of this repository: `app-debug.apk`.
 
-## Demo Video (8–10 minutes)
-- Video Link: [Add Google Drive or YouTube Unlisted link here]
